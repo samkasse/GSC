@@ -1,0 +1,5 @@
+{
+  "name": "Gorilla Summit Blockchain",
+  "description": "A blockchain-based supply chain tracker for Gorilla Summit Coffee, connecting farmers, processors, warehouses, and buyers.",
+  "requestFramePermissions": []
+}
