@@ -11,11 +11,25 @@ export default function Locations() {
       coords: '-0.8833, 29.7833'
     },
     {
+      name: 'Kisoro Volcanic Estates',
+      type: 'High-Altitude Farming',
+      address: 'Mount Sabinyo Slopes, Kisoro, Uganda',
+      desc: 'Famous for Lake Mutanda and fertile volcanic soil giving high-density specialty beans.',
+      coords: '-1.2833, 29.6833'
+    },
+    {
       name: 'Bushenyi Processing Center',
       type: 'Washing & Milling',
       address: 'Main Road, Bushenyi, Uganda',
       desc: 'State-of-the-art eco-friendly washing station and drying beds.',
       coords: '-0.5333, 30.1833'
+    },
+    {
+      name: 'Ntungamo Collection Point',
+      type: 'Regional Hub',
+      address: 'Mbarara-Kabale Rd, Ntungamo, Uganda',
+      desc: 'Central collection point for smallholder farmers across the southwest region.',
+      coords: '-0.8795, 30.2641'
     },
     {
       name: 'Kampala Central Warehouse',
@@ -67,7 +81,7 @@ export default function Locations() {
               </div>
               <div className="flex items-center">
                 <Mail className="w-5 h-5 mr-3 text-emerald-400" />
-                <span>visit@gorillasummit.com</span>
+                <a href="mailto:SamAgabaK@gmail.com" className="hover:text-amber-400 transition-colors">SamAgabaK@gmail.com</a>
               </div>
             </div>
           </div>

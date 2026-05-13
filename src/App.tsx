@@ -14,6 +14,7 @@ import Explorer from './pages/Explorer';
 import MarketPrices from './pages/MarketPrices';
 import Gallery from './pages/Gallery';
 import Locations from './pages/Locations';
+import Legal from './pages/Legal';
 
 function ProtectedRoute({ children, allowedRoles }: { children: React.ReactNode, allowedRoles?: string[] }) {
   const { user } = useAuth();
@@ -54,6 +55,7 @@ function AppRoutes() {
         <Route path="market" element={<MarketPrices />} />
         <Route path="gallery" element={<Gallery />} />
         <Route path="locations" element={<Locations />} />
+        <Route path="legal" element={<Legal />} />
       </Route>
     </Routes>
   );

@@ -3,12 +3,14 @@ import { Camera, MapPin } from 'lucide-react';
 
 export default function Gallery() {
   const images = [
-    { url: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=800', title: 'Coffee Cherries', location: 'Kanungu Farms' },
-    { url: 'https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&q=80&w=800', title: 'Drying Process', location: 'Bushenyi Processing' },
-    { url: 'https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=800', title: 'Roasted Beans', location: 'Kampala Roastery' },
-    { url: 'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=800', title: 'Morning Harvest', location: 'Kanungu Farms' },
-    { url: 'https://images.unsplash.com/photo-1524350876685-274059332603?auto=format&fit=crop&q=80&w=800', title: 'Quality Control', location: 'Kampala Warehouse' },
-    { url: 'https://images.unsplash.com/photo-1620189507195-68309c04c4d0?auto=format&fit=crop&q=80&w=800', title: 'Pour Over', location: 'Global Buyers' },
+    { url: 'https://static.wixstatic.com/media/b50d80_efbfeaf4252f4f84b3f6a01966669b01~mv2.jpeg', title: 'Specialty Cherry Harvest', location: 'Kanungu Hills' },
+    { url: 'https://images.unsplash.com/photo-1559056191-4917a112faee?auto=format&fit=crop&q=80&w=800', title: 'Mountain Arabica Picking', location: 'Ntungamo Region' },
+    { url: 'https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?auto=format&fit=crop&q=80&w=800', title: 'Solar Drying Platforms', location: 'Bushenyi Center' },
+    { url: 'https://images.unsplash.com/photo-1621345598695-02194605963b?auto=format&fit=crop&q=80&w=800', title: 'Volcanic Soil Cultivation', location: 'Kisoro District' },
+    { url: 'https://images.unsplash.com/photo-1524350876685-274059332603?auto=format&fit=crop&q=80&w=800', title: 'Hand-Sorted Specialty Beans', location: 'Kampala Roastery' },
+    { url: 'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80&w=800', title: 'Bwindi Forest Edge Farming', location: 'Kanungu Farms' },
+    { url: 'https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&q=80&w=800', title: 'Eco-Friendly Milling', location: 'Bushenyi Processing' },
+    { url: 'https://images.unsplash.com/photo-1620189507195-68309c04c4d0?auto=format&fit=crop&q=80&w=800', title: 'Buyer Cupping Session', location: 'Global Logistics' },
   ];
 
   return (

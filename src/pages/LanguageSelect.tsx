@@ -1,11 +1,14 @@
-import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import React, { useState } from 'react';
+import { useNavigate, Link } from 'react-router-dom';
 import { useLanguage } from '../lib/LanguageContext';
 import Logo from '../components/Logo';
+import { CheckCircle2, ShieldAlert } from 'lucide-react';
 
 export default function LanguageSelect() {
-  const { setLanguage } = useLanguage();
+  const { setLanguage, t } = useLanguage();
   const navigate = useNavigate();
+  const [agreed, setAgreed] = useState(false);
+  const [showError, setShowError] = useState(false);
 
   const languages = [
     { code: 'en', name: 'English', native: 'English' },
@@ -16,6 +19,10 @@ export default function LanguageSelect() {
   ];
 
   const handleSelect = (code: any) => {
+    if (!agreed) {
+      setShowError(true);
+      return;
+    }
     setLanguage(code);
     navigate('/login');
   };
@@ -58,6 +65,32 @@ export default function LanguageSelect() {
                 <span className="text-sm text-stone-500">{lang.name}</span>
               </button>
             ))}
+          </div>
+
+          <div className="mt-8 space-y-4">
+            <label className="flex items-start space-x-3 cursor-pointer group">
+              <div className="relative flex items-center">
+                <input
+                  type="checkbox"
+                  checked={agreed}
+                  onChange={(e) => {
+                    setAgreed(e.target.checked);
+                    if (e.target.checked) setShowError(false);
+                  }}
+                  className="peer h-5 w-5 rounded border-white/30 bg-white/5 text-emerald-600 focus:ring-emerald-500 cursor-pointer"
+                />
+              </div>
+              <div className="text-sm text-stone-200 font-light">
+                {t('legal.agree')} <Link to="/legal" className="text-amber-400 hover:underline">({t('legal.read')})</Link>
+              </div>
+            </label>
+
+            {showError && (
+              <div className="flex items-center space-x-2 text-red-400 text-sm animate-pulse">
+                <ShieldAlert className="w-4 h-4" />
+                <span>{t('legal.must_agree')}</span>
+              </div>
+            )}
           </div>
         </div>
       </div>

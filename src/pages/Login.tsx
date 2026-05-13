@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../lib/AuthContext';
 import { useLanguage } from '../lib/LanguageContext';
 import { blockchain } from '../lib/blockchain';
-import { Sprout, Factory, Warehouse, ShoppingCart, Globe } from 'lucide-react';
+import { Sprout, Factory, Warehouse, ShoppingCart, Globe, Mail } from 'lucide-react';
 import Logo from '../components/Logo';
 
 export default function Login() {
@@ -53,7 +53,25 @@ export default function Login() {
 
       {/* Role Selection */}
       <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="flex justify-end mb-4">
+        <div className="flex justify-between mb-4">
+          <div className="flex space-x-6">
+            <a 
+              href="https://www.gorillasummitcoffee.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-stone-500 hover:text-emerald-700 flex items-center text-sm font-light transition-colors"
+            >
+              <Globe className="w-4 h-4 mr-1" />
+              Visit official website
+            </a>
+            <a 
+              href="mailto:SamAgabaK@gmail.com"
+              className="text-stone-500 hover:text-emerald-700 flex items-center text-sm font-light transition-colors"
+            >
+              <Mail className="w-4 h-4 mr-1" />
+              Contact support
+            </a>
+          </div>
           <button 
             onClick={() => navigate('/language')}
             className="text-stone-500 hover:text-emerald-700 flex items-center text-sm font-light transition-colors"

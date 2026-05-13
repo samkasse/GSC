@@ -2,7 +2,7 @@ import React from 'react';
 import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../lib/AuthContext';
 import { useLanguage } from '../lib/LanguageContext';
-import { LayoutDashboard, Sprout, Factory, Warehouse, ShoppingCart, Search, LogOut, TrendingUp, Image as ImageIcon, ArrowLeft, MapPin, Globe } from 'lucide-react';
+import { LayoutDashboard, Sprout, Factory, Warehouse, ShoppingCart, Search, LogOut, TrendingUp, Image as ImageIcon, ArrowLeft, MapPin, Globe, Shield, Mail } from 'lucide-react';
 import { cn } from '../lib/utils';
 import Logo from './Logo';
 
@@ -22,6 +22,7 @@ export default function Layout() {
     { name: t('nav.explorer'), href: '/explorer', icon: Search },
     { name: t('nav.gallery'), href: '/gallery', icon: ImageIcon },
     { name: t('nav.locations'), href: '/locations', icon: MapPin },
+    { name: t('nav.legal'), href: '/legal', icon: Shield },
   ];
 
   return (
@@ -65,6 +66,22 @@ export default function Layout() {
         </nav>
 
         <div className="p-4 space-y-2">
+          <a
+            href="https://www.gorillasummitcoffee.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center space-x-3 px-3 py-2.5 w-full rounded-lg text-emerald-200 hover:bg-white/10 hover:text-white transition-colors border border-emerald-500/20"
+          >
+            <Globe className="w-5 h-5 flex-shrink-0" />
+            <span className="truncate">Official Website</span>
+          </a>
+          <a
+            href="mailto:SamAgabaK@gmail.com"
+            className="flex items-center space-x-3 px-3 py-2.5 w-full rounded-lg text-stone-300/70 hover:bg-white/5 hover:text-white transition-colors"
+          >
+            <Mail className="w-5 h-5 flex-shrink-0" />
+            <span className="truncate">Contact Support</span>
+          </a>
           <button
             onClick={() => navigate('/language')}
             className="flex items-center space-x-3 px-3 py-2.5 w-full rounded-lg text-stone-300/70 hover:bg-white/5 hover:text-white transition-colors"
